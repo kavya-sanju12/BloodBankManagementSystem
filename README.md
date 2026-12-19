@@ -25,4 +25,4 @@ A Java and MySQL based Blood Bank Management System.
 6. Run Login.java.
 
 ## Developer
-Subhash
+mahalakhmi and kavya
